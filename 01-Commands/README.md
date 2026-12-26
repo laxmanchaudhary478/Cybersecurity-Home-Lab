@@ -2,3 +2,25 @@
 
 This folder contains Linux, Windows CMD, and PowerShell commands used during my Windows Server and Windows Client configuration lab.
 ip addr (ip	Linux networking utility addr	Short for address; displays IP informatio)
+
+hostname -I
+What it does: Displays your Kali machine's IP address.
+
+ip addr
+What it does: Displays network interfaces and IP addresses.
+
+ping -c 4 192.168.122.231
+What it does: Sends four packets to Ubuntu to check connectivity.
+
+ssh abinash1998@192.168.122.231
+What it does: Remotely connects to your Ubuntu Server.
+
+hostname
+What it does: Displays the target computer's name.
+
+nmap -sV 192.168.122.231
+What it does:
+- nmap – Scans network ports.
+- -sV – Identifies running service versions.
+- IP address – Your Ubuntu target.
+
