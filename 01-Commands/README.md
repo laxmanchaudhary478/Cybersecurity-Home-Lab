@@ -24,3 +24,10 @@ What it does:
 - -sV – Identifies running service versions.
 - IP address – Your Ubuntu target.
 
+nmap -p 22 --script ssh2-enum-algos 192.168.122.231
+Command explanation:
+- nmap – Network scanning tool.
+- -p 22 – Scan SSH port.
+- ssh2-enum-algos – Identify supported SSH algorithms.
+- 192.168.122.231 – Your Ubuntu Server IP.
+
