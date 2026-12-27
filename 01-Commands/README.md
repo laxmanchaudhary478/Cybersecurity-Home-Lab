@@ -31,3 +31,10 @@ Command explanation:
 - ssh2-enum-algos – Identify supported SSH algorithms.
 - 192.168.122.231 – Your Ubuntu Server IP.
 
+nmap -p 22 --script ssh-auth-methods 192.168.122.231
+What this command does: Checks which SSH authentication methods the server offers, such as:
+- Password authentication.
+- Public key authentication.
+This helps us understand how users can log in to the server.
+
+
