@@ -44,6 +44,16 @@ nmap	Network scanning tool
 IP address	Your Ubuntu target
 
 SSH Enumeration
+Enumeration means collecting detailed information about a target system and its services.
+
+nmap -p 22 --script ssh2-enum-algos 192.168.122.232
+map	Network scanning tool
+-p 22	Scan port 22
+--script	Run an Nmap script
+ssh2-enum-algos	Identify supported SSH algorithms
+IP address	Ubuntu target
+
+
 
 
 
