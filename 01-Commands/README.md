@@ -37,6 +37,13 @@ What this command does: Checks which SSH authentication methods the server offer
 - Public key authentication.
 This helps us understand how users can log in to the server.
 
-ip -br addr
-What it does: Displays your network interfaces and IP addresses.
+nmap -sV -p 22 192.168.122.232
+nmap	Network scanning tool
+-sV	Detect service version
+-p 22	Scan port 22 only
+IP address	Your Ubuntu target
+
+SSH Enumeration
+
+
 
