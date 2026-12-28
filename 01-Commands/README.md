@@ -53,7 +53,27 @@ map	Network scanning tool
 ssh2-enum-algos	Identify supported SSH algorithms
 IP address	Ubuntu target
 
+Next exercise – SSH Host Key Enumeration
 
+nmap -p 22 --script ssh-hostkey 192.168.122.232
+What does it do?
+It collects SSH public host keys and their fingerprints.
+
+to ubuntu aerver
+sudo ls -l /etc/ssh/ssh_host_*.pub
+What does this command do?
+- sudo – Runs the command with administrator privileges.
+- ls – Lists files.
+- /etc/ssh/ – SSH configuration directory.
+- *.pub – Finds public SSH host-key
+
+Next exercise – Generate SSH fingerprints
+for key in /etc/ssh/ssh_host_*.pub; do ssh-keygen -lf "$key"; done
+for key in	Loops through files
+/etc/ssh/ssh_host_*.pub	Selects public host keys
+ssh-keygen	SSH key management tool
+-l	Displays fingerprint
+-f	Specifies the key file
 
 
 
