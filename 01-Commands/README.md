@@ -69,11 +69,17 @@ What does this command do?
 
 Next exercise – Generate SSH fingerprints
 for key in /etc/ssh/ssh_host_*.pub; do ssh-keygen -lf "$key"; done
-for key in	Loops through files
-/etc/ssh/ssh_host_*.pub	Selects public host keys
-ssh-keygen	SSH key management tool
--l	Displays fingerprint
--f	Specifies the key file
+Command	Meaning
+for key in-Starts a loop
+/etc/ssh/-SSH configuration directory
+ssh_host_*.pub-Selects all public SSH host keys
+do-Starts the loop action
+ssh-keygen-SSH key management tool
+-l-Displays the fingerprint
+-f	-Specifies a key file
+"""$key"""	-Uses the current key filename
+done	-Ends the loop
+
 
 
 
