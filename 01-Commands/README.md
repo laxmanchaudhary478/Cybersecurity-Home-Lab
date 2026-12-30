@@ -60,7 +60,7 @@ What does it do?
 It collects SSH public host keys and their fingerprints.
 
 to ubuntu aerver
-sudo ls -l /etc/ssh/ssh_host_*.pub
+sudo ls -l /etc/ssh/ssh_host_*.pubStep 2 – Investigate SSH logs
 What does this command do?
 - sudo – Runs the command with administrator privileges.
 - ls – Lists files.
@@ -88,7 +88,7 @@ Step 1 – Connect to Ubuntu Server
 ssh abinash1998@192.168.122.231
 Then run following commands
 whoami
-hostname
+hostnameStep 2 – Investigate SSH logs
 echo "$SSH_CONNECTION"  
 
 (What does SSH_CONNECTION show?)
@@ -97,6 +97,17 @@ It displays four values:
 2. Client port.
 3. Server IP address (Ubuntu).
 4. Server SSH port (normally 22).
+
+Step 2 – Investigate SSH logs
+On Ubuntu Server, run:
+sudo journalctl -u ssh -n 20 --no-pager
+Explanation:
+Command	Meaning
+sudo	Run with administrator privileges
+journalctl	View system logs
+-u ssh	Filter SSH service logs
+-n 20	Display last 20 entries
+--no-pager	Display directly in terminal
 
 
 
