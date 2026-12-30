@@ -109,6 +109,17 @@ journalctl	View system logs
 -n 20	Display last 20 entries
 --no-pager	Display directly in terminal
 
+Next exercise – Identify successful and failed SSH logins
+On your Ubuntu Server, run:
+sudo journalctl -u ssh --since today --no-pager | grep -E 'Accepted|Failed|Invalid user'
+What this command does:
+- journalctl – Reads system logs.
+- -u ssh – Filters SSH logs.
+- --since today – Shows today's events.
+- grep – Filters specific authentication events.
+- Accepted – Successful login.
+- Failed – Failed authentication.
+- Invalid user – Attempt to log in with an unknown username.
 
 
 
