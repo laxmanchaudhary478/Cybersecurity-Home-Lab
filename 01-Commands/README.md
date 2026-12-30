@@ -80,6 +80,9 @@ ssh-keygen-SSH key management tool
 """$key"""	-Uses the current key filename
 done	-Ends the loop
 
+ssh-keyscan -t ed25519 192.168.122.232 2>/dev/null | ssh-keygen -lf -
+Purpose: Retrieve the Ubuntu Server's ED25519 public key remotely and calculate its fingerprint.
+
 
 
 
