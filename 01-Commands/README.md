@@ -85,6 +85,19 @@ Purpose: Retrieve the Ubuntu Server's ED25519 public key remotely and calculate 
 
 Next Exercise SSH Authentication and Login Testing
 Step 1 – Connect to Ubuntu Server
+ssh abinash1998@192.168.122.231
+Then run following commands
+whoami
+hostname
+echo "$SSH_CONNECTION"  
+
+(What does SSH_CONNECTION show?)
+It displays four values:
+1. Client IP address (Kali).
+2. Client port.
+3. Server IP address (Ubuntu).
+4. Server SSH port (normally 22).
+
 
 
 
