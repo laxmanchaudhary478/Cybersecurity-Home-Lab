@@ -83,6 +83,8 @@ done	-Ends the loop
 ssh-keyscan -t ed25519 192.168.122.232 2>/dev/null | ssh-keygen -lf -
 Purpose: Retrieve the Ubuntu Server's ED25519 public key remotely and calculate its fingerprint.
 
+Next Exercise SSH Authentication and Login Testing
+Step 1 – Connect to Ubuntu Server
 
 
 
