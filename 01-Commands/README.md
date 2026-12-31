@@ -168,3 +168,13 @@ tcpdump	Network packet capture tool
 -nn	Don't resolve IP addresses or port names
 host	Filter traffic involving this IP
 tcp port 22	Capture SSH TCP traffic
+
+Step-2 Generate SSH traffic
+Keep the first Kali terminal running.
+Open a second Kali terminal and execute:
+ssh abinash1998@192.168.122.231
+Enter your Ubuntu password, then disconnect:
+exit 
+Step 3 – Stop the capture
+Return to your first Kali terminal and press:
+Ctrl + C
