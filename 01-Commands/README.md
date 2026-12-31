@@ -121,5 +121,14 @@ What this command does:
 - Failed – Failed authentication.
 - Invalid user – Attempt to log in with an unknown username.
 
-
+sudo ss -lntp | grep ':22'
+run this to ubuntu server
+sudo	Runs the command with administrator privileges.
+ss	Displays network socket information.
+-l	Shows listening sockets.
+-n	Displays numerical IP addresses and port numbers.
+-t	Displays TCP connections only.
+-p	Displays the process using the socket.
+\|	Sends the output to another command.
+grep ':22'	Filters results containing port 22.
 
