@@ -160,3 +160,5 @@ What does this mean?
 - Your SSH service can still be running and listening on port 22.
 
 Capture SSH network traffic using tcpdump
+Step 1 – Open Kali Linux terminal
+sudo tcpdump -i any -nn host 192.168.122.231 and tcp port 22
