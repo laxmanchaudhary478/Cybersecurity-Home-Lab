@@ -147,4 +147,16 @@ Send-Q 0	No data currently waiting in the send queue.
 192.168.122.146	Kali Linux IP address.
 :52878	Temporary source port selected by Kali.
 
+Observe SSH disconnection
+on kali run 
+exit
+and ubuntu run same command again
+sudo ss -tnp state established '( sport = :22 )'
+result
+Recv-Q  Send-Q  Local Address:Port  Peer Address:Port  Process
+What does this mean?
+- Kali disconnected from Ubuntu.
+- No established SSH connection matching the filter remains.
+- Your SSH service can still be running and listening on port 22.
 
+Capture SSH network traffic using tcpdump
