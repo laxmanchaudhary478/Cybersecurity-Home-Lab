@@ -137,11 +137,14 @@ ssh abinash1998@192.168.122.231
 On the Ubuntu VM's own console, run:
 sudo ss -tnp state established '( sport = :22 )'
 result will be something like
-ESTAB 0 0 192.168.122.231:22 192.168.122.146:xxxxx
-ESTAB	Established connection
-192.168.122.231	Ubuntu Server
-22	SSH server port
-192.168.122.146	Kali Linux
-xxxxx	Kali's temporary source port
+Recv-Q Send-Q Local Address:Port       Peer Address:Port
+0      0      192.168.122.231:22       192.168.122.146:52878
+meaning
+Recv-Q 0	No data currently waiting in the receive queue.
+Send-Q 0	No data currently waiting in the send queue.
+192.168.122.231	Ubuntu Server IP address.
+:22	Ubuntu SSH port.
+192.168.122.146	Kali Linux IP address.
+:52878	Temporary source port selected by Kali.
 
 
