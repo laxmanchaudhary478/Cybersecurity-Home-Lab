@@ -162,3 +162,9 @@ What does this mean?
 Capture SSH network traffic using tcpdump
 Step 1 – Open Kali Linux terminal
 sudo tcpdump -i any -nn host 192.168.122.231 and tcp port 22
+meaning
+tcpdump	Network packet capture tool
+-i any	Capture on all available interfaces
+-nn	Don't resolve IP addresses or port names
+host	Filter traffic involving this IP
+tcp port 22	Capture SSH TCP traffic
