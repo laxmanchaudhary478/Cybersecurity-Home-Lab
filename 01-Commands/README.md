@@ -132,3 +132,8 @@ ss	Displays network socket information.
 \|	Sends the output to another command.
 grep ':22'	Filters results containing port 22.
 
+Monitor active SSH connections
+ssh abinash1998@192.168.122.231
+On the Ubuntu VM's own console, run:
+sudo ss -tnp state established '( sport = :22 )'
+
