@@ -249,6 +249,8 @@ ssh-session.pcap	Your saved packet capture file
 tcp	Filter for TCP protocol
 port 22	Filter for SSH port 22
 
+Next exercise: Inspect SSH encryption
+
 
 
 
