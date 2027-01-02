@@ -206,5 +206,16 @@ Stop packet capture
 return to terminal 1 then press control+c
 Verify your PCAP file run 
 ls -lh ssh-session.pcap
+meaning
+- ls = List files.
+- -l = Detailed information.
+- -h = Human-readable file size.
+
+tcpdump -nn -r ssh-session.pcap
+meaning
+- -r = Read packets from a saved file.
+- -nn = Display numeric IP addresses and ports.
+
+
 
 
