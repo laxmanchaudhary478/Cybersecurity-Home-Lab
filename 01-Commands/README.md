@@ -239,6 +239,16 @@ tcp[tcpflags]	Examine TCP flags
 & tcp-syn	Check whether SYN is set
 != 0	Display packets where SYN is present
 
+Identify the complete TCP handshake
+tcpdump -nn -r ssh-session.pcap 'tcp port 22'
+meaning
+tcpdump	Network packet capture and analysis tool
+-nn	Do not resolve IP addresses or port numbers into names
+-r	Read packets from an existing capture file
+ssh-session.pcap	Your saved packet capture file
+tcp	Filter for TCP protocol
+port 22	Filter for SSH port 22
+
 
 
 
