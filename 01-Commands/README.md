@@ -195,4 +195,16 @@ port 22	Capture SSH traffic
 
 Connect to Ubuntu Server in next terminal then run
 ssh abinash1998@192.168.122.50
+to generate some traffic run
+whoami
+hostname
+ip addr
+ls
+date
+exit
+Stop packet capture
+return to terminal 1 then press control+c
+Verify your PCAP file run 
+ls -lh ssh-session.pcap
+
 
