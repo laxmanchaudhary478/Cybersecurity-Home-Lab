@@ -178,3 +178,5 @@ exit
 Step 3 – Stop the capture
 Return to your first Kali terminal and press:
 Ctrl + C
+
+Next exercise: Save and inspect SSH traffic
