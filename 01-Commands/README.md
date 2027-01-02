@@ -231,7 +231,13 @@ wc -l counts the number of packet lines displayed.
 
 Check SSH connection details
 tcpdump -nn -r ssh-session.pcap 'tcp[tcpflags] & (tcp-syn|tcp-fin) != 0'
-
+meaning
+tcpdump	Packet analysis tool
+-nn	Display numeric addresses and ports
+-r	Read saved PCAP file
+tcp[tcpflags]	Examine TCP flags
+& tcp-syn	Check whether SYN is set
+!= 0	Display packets where SYN is present
 
 
 
