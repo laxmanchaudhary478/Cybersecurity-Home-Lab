@@ -216,6 +216,23 @@ meaning
 - -r = Read packets from a saved file.
 - -nn = Display numeric IP addresses and ports.
 
+Inspect TCP flags
+tcpdump -nn -r ssh-session.pcap -v
+meaning
+[S]	SYN – starts connection
+[S.]	SYN-ACK – server responds
+[.]	ACK – acknowledges data
+[P.]	PUSH + ACK – carries data
+[F.]	FIN + ACK – closes connection
+
+Count captured packets
+tcpdump -nn -r ssh-session.pcap | wc -l
+wc -l counts the number of packet lines displayed.
+
+Check SSH connection details
+tcpdump -nn -r ssh-session.pcap 'tcp[tcpflags] & (tcp-syn|tcp-fin) != 0'
+
+
 
 
 
