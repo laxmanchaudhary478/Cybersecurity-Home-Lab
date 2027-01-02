@@ -180,6 +180,7 @@ Return to your first Kali terminal and press:
 Ctrl + C
 
 Next exercise: Save and inspect SSH traffic
+in first kali terminal run
 sudo tcpdump -i eth0 -nn -s 0 -w ssh-session.pcap 'host 192.168.122.50 and port 22'
 meaning
 sudo	Run with administrator privileges
@@ -191,3 +192,7 @@ tcpdump	Capture network packets
 ssh-session.pcap	Name of the capture file
 host 192.168.122.231	Capture traffic involving Ubuntu Server
 port 22	Capture SSH traffic
+
+Connect to Ubuntu Server in next terminal then run
+ssh abinash1998@192.168.122.50
+
